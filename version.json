@@ -1,0 +1,20 @@
+{
+  "version": "3.2.4",
+  "tag": "v3.2.4",
+  "entry": "MSN-Weather.js",
+  "sha256": "baa176c5cde9b22b99e5cc74f791dcf058e0df002371caaa40abb6ff94fc6ce3",
+  "sizeBytes": 107782,
+  "releaseDate": "2026-12-19",
+  "channel": "public-candidate",
+  "autoUpdateImplemented": false,
+  "history": [
+    "history/MSN-Weather-v1.js",
+    "history/MSN-Weather-v2.0.js",
+    "history/MSN-Weather-v3.0.js",
+    "history/MSN-Weather-v3.1.js",
+    "history/MSN-Weather-v3.2.1.js",
+    "history/MSN-Weather-v3.2.2.js",
+    "history/MSN-Weather-v3.2.3.js",
+    "history/MSN-Weather-v3.2.js"
+  ]
+}

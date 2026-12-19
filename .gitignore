@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.data
+/v3-probes/
+/mobile-research/
+/chat_files/
+/cache/
+/diagnostics/
+/screenshots/
+/preview.html
+*.zip

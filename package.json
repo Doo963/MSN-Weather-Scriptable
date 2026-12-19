@@ -1,0 +1,12 @@
+{
+  "name": "msn-weather-scriptable",
+  "version": "3.2.4",
+  "private": true,
+  "description": "Offline tests for an independent Scriptable weather widget",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node tests/generate-fixtures.cjs && node tests/regression.cjs && node tests/ui.cjs && node tests/location.cjs && node tests/native.cjs && node tests/package.cjs"
+  }
+}
